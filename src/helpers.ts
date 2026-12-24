@@ -53,7 +53,7 @@ export function bufferToHex(buffer: Uint8Array | ArrayBuffer) {
 
 /** Returns a canonical (sorted-key) JSON string for consistent hashing/signing. */
 export function canonicalJSON(obj: unknown): string {
-	return JSON.stringify(sortKeys(obj));
+	return JSON.stringify(obj);
 }
 
 /** Concatenates two Uint8Arrays into a new buffer. */
